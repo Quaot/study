@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T21:00:00-05:00",
+  "updated": "2026-11-28T23:30:00-05:00",
   "term": "Fall 2026 · 1A Electrical Engineering",
   "rhythm": [
     {
@@ -1740,7 +1740,7 @@
           "title": "Math 117: partial fractions and derivative rules, Block 1",
           "status": "done",
           "doc": "Math 117 - Exam pack (partial fractions, derivative rules).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014a.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014a.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28partial%20fractions%2C%20derivative%20rules%29.pdf",
           "score": "About 5/21 alone (19F Q4(a)). 19F Q4(b), 22F Q2(a), (b)(i), (b)(ii) needed the two skills (16 marks)",
           "missed": [
@@ -1756,7 +1756,7 @@
           "title": "Math 117: partial fractions and derivative rules, Block 2, then mark",
           "status": "done",
           "doc": "Math 117 - Exam pack (partial fractions, derivative rules).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014a.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014a.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28partial%20fractions%2C%20derivative%20rules%29.pdf",
           "score": "Q5 (limit definition) right, Q6 right (d, e not fully simplified). Q3, Q4: long division slips (error carried forward)",
           "missed": [
@@ -1779,7 +1779,7 @@
           "title": "Math 117: limits and continuity, Block 2, then mark",
           "status": "done",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "score": "Q3 right. Q2(a)(b), Q4 first part, Q6 missed. Q5 IVT logic right but incomplete",
           "missed": [
@@ -1798,7 +1798,7 @@
           "title": "Math 115: matrix multiplication and inverses, Block 1 (read the 3-page review first)",
           "status": "done",
           "doc": "Math 115 - Exam pack (matrix multiplication, inverses).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1014.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1014.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20115%20-%20Exam%20pack%20%28matrix%20multiplication%2C%20inverses%29.pdf",
           "score": "All right except Q2 and Q4 (copying slip in [A|I]: an entry written one column too far, right block came out zeros)",
           "missed": [
@@ -1814,7 +1814,7 @@
           "title": "Math 115: matrix multiplication and inverses, Block 2",
           "status": "moved",
           "doc": "Math 115 - Exam pack (matrix multiplication, inverses).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1014.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1014.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20115%20-%20Exam%20pack%20%28matrix%20multiplication%2C%20inverses%29.pdf",
           "note": "Moved to Sat Oct 24, 8:00 (Block 1 ran long; ECE 150 first)"
         },
@@ -1826,7 +1826,7 @@
           "title": "Math 115: inverses, Block 3 (proofs), then mark",
           "status": "moved",
           "doc": "Math 115 - Exam pack (matrix multiplication, inverses).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1014.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1014.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20115%20-%20Exam%20pack%20%28matrix%20multiplication%2C%20inverses%29.pdf",
           "note": "Moved to Sat Oct 24, 9:00"
         },
@@ -1838,7 +1838,7 @@
           "status": "done",
           "title": "ECE 150: bitwise and integer types pack, Block 1 (read the review first)",
           "doc": "ECE 150 - Exam pack (Bitwise and integer types).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/ECE%20150%20-%20Exam%20pack%20%28Bitwise%20and%20integer%20types%29.pdf",
           "score": "Q1-Q6 done (to mark). Q7 on goes to Saturday"
         },
@@ -1850,7 +1850,7 @@
           "title": "ECE 150: arrays Q4, then Block 2, then mark",
           "status": "done",
           "doc": "ECE 150 - Exam pack (arrays).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1013.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1013.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/ECE%20150%20-%20Exam%20pack%20%28arrays%29.pdf",
           "score": "Up to Q5 (Q4 with help in the fork). Rest to Saturday Pass 2"
         },
@@ -1869,7 +1869,7 @@
           "title": "Math 117 conics check: Block 2 only (midterm-style, incl. ellipse + tangent), then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (conic sections).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014b.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014b.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28conic%20sections%29.pdf",
           "note": "Moved to Sat 7:40 pm (stopped for the night)"
         },
@@ -1899,7 +1899,7 @@
           "title": "Math 115 theorems: chapter 1, read then recite",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Moved to Fri 9:00 (late start)"
         },
@@ -1911,7 +1911,7 @@
           "title": "Math 117 DIAGNOSTIC: F25 midterm, 100 min, timed, closed book, formula sheet only",
           "status": "done",
           "doc": "F25-M (MOCK).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\MATH117-F25-M (mock).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\f25-m.pdf",
           "note": "Exam conditions. Don't look anything up. This shows what to fix",
           "score": "32/54 (59%), strict marking. Finished in time",
           "missed": [
@@ -1932,7 +1932,7 @@
           "title": "Mark the F25 diagnostic with the answer key, send Claude every miss",
           "status": "done",
           "doc": "F25-M (MOCK) - ANSWER KEY.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\MATH117-F25-M-S (answer key, open after mock).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\f25-m-s.pdf",
           "score": "Marked: 32/54. Right: limits at infinity, squeeze, partial fractions, Heaviside, inverse trig, hyperbolic inverse"
         },
         {
@@ -1959,7 +1959,7 @@
           "title": "ECE 150: functions and the call stack, Block 1 (extended: new topic), then mark",
           "status": "done",
           "doc": "ECE 150 - Exam pack (functions and call stack).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20150%20-%20Exam%20pack%20%28functions%20and%20call%20stack%29.pdf",
           "score": "Done and marked, but needed the answer key to get through it (new topic: references, pass-by-value vs reference, call stack)"
         },
@@ -1971,7 +1971,7 @@
           "title": "ECE 150: functions and the call stack, Block 2, then mark",
           "status": "done",
           "doc": "ECE 150 - Exam pack (functions and call stack).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20150%20-%20Exam%20pack%20%28functions%20and%20call%20stack%29.pdf",
           "score": "Q8, Q9, Q11, Q12 right without the key, Q10 mostly. Q13: loop order (increment before the if)",
           "missed": [
@@ -1987,7 +1987,7 @@
           "title": "Math 117: Lecture 15 derivatives (log diff, MVT), Block 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (Lecture 15 derivatives).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/Math%20117%20-%20Exam%20pack%20%28Lecture%2015%20derivatives%29.pdf",
           "note": "Moved to Fri 7:40 pm"
         },
@@ -2010,7 +2010,7 @@
           "title": "Marmoset project: Integer Functions, part 1",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to Fri 8:40 pm"
         },
         {
@@ -2021,7 +2021,7 @@
           "title": "Math 115 theorems: chapter 1, read each box, cover it, recite it",
           "status": "done",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf"
         },
         {
@@ -2032,7 +2032,7 @@
           "title": "Math 117: Lecture 15 derivatives (inverse, implicit), Block 1",
           "status": "done",
           "doc": "Math 117 - Exam pack (Lecture 15 derivatives).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/Math%20117%20-%20Exam%20pack%20%28Lecture%2015%20derivatives%29.pdf",
           "score": "Q6 right. Q3, Q5 mostly. Q1, Q4, Q7 wrong. Correcting all after dinner",
           "missed": [
@@ -2051,7 +2051,7 @@
           "title": "Marmoset project: part 2",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Folded into Friday Marmoset blocks (functions ran long)"
         },
         {
@@ -2062,7 +2062,7 @@
           "title": "ECE 190: Weeks 1-2 sheets, then the self-tests",
           "status": "moved",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf",
           "note": "Moved to 10-16 15:30"
         }
@@ -2081,7 +2081,7 @@
           "title": "Math 117: limits pack, Block 3 (exam questions)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "note": "Moved to 10-17 13:10"
         },
@@ -2100,7 +2100,7 @@
           "title": "Math 117: F23 midterm questions, part 1 (in the F23/F24 pack, do ONLY the F23 ones)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved to 10-18 15:10"
         },
@@ -2112,7 +2112,7 @@
           "title": "Math 117: F23 midterm questions, part 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved to 10-18 16:10"
         },
@@ -2124,7 +2124,7 @@
           "title": "Math 115 theorems: chapter 2 (System-Rank, homogeneous), recite from memory",
           "status": "done",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "score": "Chapter 2: System-Rank (a)(b)(c), rank <= min(m,n), 0/1/infinity, homogeneous, underdetermined"
         },
@@ -2136,7 +2136,7 @@
           "title": "ECE 190: Weeks 1-2 sheets, then the self-tests",
           "status": "done",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf",
           "note": "Moved from Thursday"
         },
@@ -2148,7 +2148,7 @@
           "title": "ECE 190: Weeks 4-5 sheets, then the self-tests",
           "status": "done",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf"
         },
         {
@@ -2159,7 +2159,7 @@
           "title": "Marmoset project: part 4, run the tests",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to 10-18 11:40"
         },
         {
@@ -2171,7 +2171,7 @@
           "title": "ECE 190 official sample questions, Weeks 1, 2a, 2b, 4, 5 only (41 questions = a full midterm), 60 min, closed book",
           "note": "Answers are the table on the last page. Skip Weeks 8-13 (final exam only). Write down every miss: they go on your aid sheet",
           "doc": "F26 sample midterm questions.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\6 Exams\\ECE190-F26-Sample-Q (answers on last page).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\6 Exams\\f26-sa-q.pdf",
           "score": "35/41 (85%), timed, with a partly copied aid sheet",
           "missed": [
             "W1 Q1: the three academic-integrity responsibilities",
@@ -2217,7 +2217,7 @@
           "title": "Math 117: Lecture 15 derivatives (log diff, MVT), Block 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (Lecture 15 derivatives).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/Math%20117%20-%20Exam%20pack%20%28Lecture%2015%20derivatives%29.pdf",
           "note": "Moved to 10-17 20:40"
         },
@@ -2229,7 +2229,7 @@
           "title": "Marmoset project: Integer Functions, part 1",
           "status": "done",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved from Thursday",
           "score": "1 session done (log10 + tests started)"
         },
@@ -2249,7 +2249,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 2, then mark",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Sun 7:30 pm"
         },
@@ -2261,7 +2261,7 @@
           "title": "Marmoset project: part 3",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to Sat 7:40 pm"
         },
         {
@@ -2272,7 +2272,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 1",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Sat 5:40 pm"
         }
@@ -2291,7 +2291,7 @@
           "title": "Math 115 theorems: chapter 3, recite from memory",
           "status": "done",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf"
         },
         {
@@ -2319,7 +2319,7 @@
           "title": "ECE 150 DIAGNOSTIC: 2023 final, midterm-topic questions (28 marks), on paper, timed",
           "note": "Draw a line at 42 min (exam pace), keep going to 70 min. No compiler, no notes",
           "doc": "ECE 150 - F23 final (midterm topics).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1017.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1017.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1017/ECE%20150%20-%20F23%20final%20%28midterm%20topics%29.pdf",
           "score": "About 10/28 (36%) by the marking notes, in 100 min (exam pace is 42)",
           "missed": [
@@ -2339,7 +2339,7 @@
           "title": "Math 117: limits pack, Block 5 (continuity and IVT), then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "note": "Moved to 10-18 09:40"
         },
@@ -2351,7 +2351,7 @@
           "title": "Math 117: limits pack, Block 4 (exam questions)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "note": "Moved to the 'if time' pool (limits Blocks 3 and the diagnostic show what's left)"
         },
@@ -2363,7 +2363,7 @@
           "title": "Math 117: limits pack, Block 3 (exam questions)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "note": "Moved to the if-time pool: the diagnostic-targeted block takes this slot"
         },
@@ -2393,7 +2393,7 @@
           "status": "done",
           "title": "Mark the F23 diagnostic (type wrong code in and run it), send Claude every miss",
           "doc": "ECE 150 - F23 final (midterm topics).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1017.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1017.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1017/ECE%20150%20-%20F23%20final%20%28midterm%20topics%29.pdf"
         },
         {
@@ -2420,7 +2420,7 @@
           "title": "Math 117 targeted (from your diagnostic): amplitude-phase in a range, |A| > B inequalities, two-root IVT, tangent from an outside point",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved to Sunday (ECE 198 group work took the evening)"
         },
@@ -2450,7 +2450,7 @@
           "status": "moved",
           "title": "ECE 150: bitwise and integer types pack, Block 2, then mark",
           "doc": "ECE 150 - Exam pack (Bitwise and integer types).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/ECE%20150%20-%20Exam%20pack%20%28Bitwise%20and%20integer%20types%29.pdf",
           "note": "Moved to Mon 2:00 pm"
         },
@@ -2462,7 +2462,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 1",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Sunday (ECE 198 group work took the evening)"
         },
@@ -2474,7 +2474,7 @@
           "title": "Marmoset project: count, then pattern",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to Sunday (ECE 198 group work took the evening)"
         },
         {
@@ -2485,7 +2485,7 @@
           "title": "Math 117 conics check: Block 2 only (midterm-style, incl. ellipse + tangent), then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (conic sections).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014b.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014b.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28conic%20sections%29.pdf",
           "note": "Moved to Tue 9:00 pm (short)"
         },
@@ -2497,7 +2497,7 @@
           "title": "Math 117: Lecture 15 derivatives (log diff, MVT), Block 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (Lecture 15 derivatives).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/Math%20117%20-%20Exam%20pack%20%28Lecture%2015%20derivatives%29.pdf",
           "note": "Moved to Sunday (ECE 198 group work took the evening)"
         }
@@ -2525,7 +2525,7 @@
           "title": "Math 117: limits pack, Block 5 (continuity and IVT), then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (limits and continuity).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1012.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1012.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/Math%20117%20-%20Exam%20pack%20%28limits%20and%20continuity%29.pdf",
           "note": "Moved to the if-time pool"
         },
@@ -2537,7 +2537,7 @@
           "title": "Math 117 targeted (from your diagnostic): amplitude-phase in a range, |A| > B inequalities, two-root IVT, tangent from an outside point",
           "status": "done",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved from Saturday. Includes the Math 117 Pass 2 misses",
           "score": "Did 2021F Q1 and PS5 Q18 (2019 questions done earlier). Results to confirm"
@@ -2550,7 +2550,7 @@
           "title": "Math 117: Lecture 15 derivatives (log diff, MVT), Block 2, then mark",
           "status": "done",
           "doc": "Math 117 - Exam pack (Lecture 15 derivatives).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/Math%20117%20-%20Exam%20pack%20%28Lecture%2015%20derivatives%29.pdf",
           "note": "Moved from Saturday (log differentiation was 0/4 on the diagnostic)",
           "score": "Done (about 55 min), not yet marked"
@@ -2570,7 +2570,7 @@
           "title": "Math 115 theorems: the 30-question 'Which must be true?' drill",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Moved to Tue 4:00 pm (drill)"
         },
@@ -2609,7 +2609,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 1",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Mon/Tue (WaterlooWorks applications took the afternoon)"
         },
@@ -2632,7 +2632,7 @@
           "title": "Marmoset: count and pattern",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to Mon/Tue (WaterlooWorks applications took the afternoon)"
         },
         {
@@ -2643,7 +2643,7 @@
           "title": "Math 115 DIAGNOSTIC: Sample Midterm 1, Block 1 (multiple choice + Q7)",
           "status": "moved",
           "doc": "Math 115 - Exam pack (Sample Midterm 1).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20115%20-%20Exam%20pack%20%28Sample%20Midterm%201%29.pdf",
           "note": "Moved to Fri Oct 23 evening, after the ECE 150 exam"
         },
@@ -2655,7 +2655,7 @@
           "title": "Marmoset: swap_bytes, full tests, submit if done",
           "status": "moved",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Moved to Mon/Tue (WaterlooWorks applications took the afternoon)"
         },
         {
@@ -2666,7 +2666,7 @@
           "title": "Math 115 DIAGNOSTIC: Sample Midterm 1, Blocks 2-3, then mark (read every MC reason)",
           "status": "moved",
           "doc": "Math 115 - Exam pack (Sample Midterm 1).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20115%20-%20Exam%20pack%20%28Sample%20Midterm%201%29.pdf",
           "note": "Moved to Fri Oct 23 evening, after the ECE 150 exam"
         },
@@ -2678,7 +2678,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 2, then mark",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Mon 4:00 pm"
         },
@@ -2697,7 +2697,7 @@
           "title": "Math 117: F23 midterm questions, part 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved to Tue 7:40 pm"
         },
@@ -2709,7 +2709,7 @@
           "title": "Math 117: F23 midterm questions, part 1 (in the F23/F24 pack, do ONLY the F23 ones)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Moved to Mon/Tue (WaterlooWorks applications took the afternoon)"
         },
@@ -2721,7 +2721,7 @@
           "title": "ECE 190 aid sheet: finish copying (1 hour, then sleep)",
           "status": "done",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf",
           "note": "Put every sample-question miss from Friday on it first, then the exact-wording lists. One 8.5x11 sheet, both sides, handwritten",
           "score": "Copied up to page 6 of the readable version (pages 7-16 left)"
@@ -2740,7 +2740,7 @@
           "title": "Marmoset: count and pattern",
           "status": "done",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Due Tue 11:59 pm. If you have class, move this after it",
           "score": "Finished Sun night (count fixed)"
         },
@@ -2752,7 +2752,7 @@
           "title": "Marmoset: swap_bytes, full tests, submit if done",
           "status": "done",
           "doc": "ECE_150_Project_2_specifications.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P2-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p2-sp.pdf",
           "note": "Due Tue Oct 20. Submit today",
           "score": "Finished Sun night (count fixed)"
         },
@@ -2774,7 +2774,7 @@
           "status": "moved",
           "title": "ECE 150: bitwise and integer types pack, Block 2, then mark",
           "doc": "ECE 150 - Exam pack (Bitwise and integer types).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/ECE%20150%20-%20Exam%20pack%20%28Bitwise%20and%20integer%20types%29.pdf",
           "note": "Moved to Tue (before the ECE 150 mock)"
         },
@@ -2786,7 +2786,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 1",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Tue (before the ECE 150 mock)"
         },
@@ -2805,7 +2805,7 @@
           "title": "Math 117 MOCK: F24 midterm, whole paper, 100 min, timed, closed book",
           "status": "done",
           "doc": "F24-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\MATH117-F24-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\f24-m.pdf",
           "note": "Formula sheet only. Exam conditions",
           "score": "54/68 (79%), strict. Up from 59% on the F25 diagnostic",
           "missed": [
@@ -2822,7 +2822,7 @@
           "title": "Mark the F24 mock with the F23/F24 pack solutions (the F24 ones), log every miss",
           "status": "done",
           "doc": "F25-M (MOCK).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\MATH117-F25-M (mock).pdf"
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\6 Exams\\f25-m.pdf"
         },
         {
           "start": "20:50",
@@ -2832,7 +2832,7 @@
           "title": "Math 115 theorem map (page 2): recite it",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Folded into Tue 1:00 theorem drill"
         },
@@ -2887,7 +2887,7 @@
           "title": "Math 115 theorems: the 30-question 'Which must be true?' drill, then the map",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Moved to Wed 9:30 (merged with the theorem recall)"
         },
@@ -2899,7 +2899,7 @@
           "title": "ECE 150: variables, expressions, conditionals, Block 1",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Moved to Thu 7:30 pm (aid sheet first, the ECE 190 exam is tomorrow)"
         },
@@ -2920,7 +2920,7 @@
           "status": "moved",
           "title": "ECE 150: bitwise and integer types pack, Block 2, then mark",
           "doc": "ECE 150 - Exam pack (Bitwise and integer types).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/ECE%20150%20-%20Exam%20pack%20%28Bitwise%20and%20integer%20types%29.pdf",
           "note": "Moved to Thu 7:30 pm (aid sheet first, the ECE 190 exam is tomorrow)"
         },
@@ -2939,7 +2939,7 @@
           "title": "ECE 150 MOCK: F25 midterm (clean paper), 90 min, on paper, timed",
           "status": "done",
           "doc": "F25-M (mock version).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F25-M (mock version).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f25-m.pdf",
           "score": "About 22/48 (46%), marked against the key. Took 134 min of working time (50 + 50 + 34, breaks not counted) against 90 min allowed",
           "missed": [
             "Q3 1/4 scientific notation: unfinished (counted digits, no output)",
@@ -2962,7 +2962,7 @@
           "title": "Mark the ECE 150 mock with the F25 answer key, type in wrong code and run it",
           "status": "done",
           "doc": "F25-M-S (answer key, open after mock).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F25-M-S (older answer key, from graded copy, open after mock).pdf"
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f25-m-s-v1.pdf"
         },
         {
           "start": "19:35",
@@ -2981,7 +2981,7 @@
           "title": "Math 117: F23 midterm questions, part 2, then mark",
           "status": "moved",
           "doc": "Math 117 - Exam pack (midterms F23 and F24).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20117%20-%20Exam%20pack%20%28midterms%20F23%20and%20F24%29.pdf",
           "note": "Merged into a full F23 paper on Wed 7:00 pm"
         },
@@ -3009,7 +3009,7 @@
           "title": "Math 117 conics check: 2 midterm-style questions only (30 min)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (conic sections).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014b.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014b.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28conic%20sections%29.pdf",
           "note": "Moved to Wed 10:50 (electrical session tonight)"
         },
@@ -3036,7 +3036,7 @@
           "title": "Math 115 theorems: 20-min recall, chapter 3 inverse rules",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Moved to Fri evening (late start, aid sheet first)"
         },
@@ -3048,7 +3048,7 @@
           "title": "ECE 190: finish the aid sheet (readable pages 14-16, side 2 halfway done). Last part of p.16 at 12:15",
           "status": "done",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf",
           "score": "Aid sheet finished"
         },
@@ -3060,7 +3060,7 @@
           "title": "Math 117 conics check: 2 midterm-style questions only (30 min)",
           "status": "moved",
           "doc": "Math 117 - Exam pack (conic sections).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014b.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014b.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28conic%20sections%29.pdf",
           "note": "Moved to Thu morning (aid sheet ran long)"
         },
@@ -3100,7 +3100,7 @@
           "title": "ECE 190 MIDTERM",
           "status": "done",
           "doc": "ECE 190 - Lecture summary sheets filled (Weeks 1-5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W01-05-Sum-Mine.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w01-05-sm-me.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1012/ECE%20190%20-%20Lecture%20summary%20sheets%20filled%20%28Weeks%201-5%29.pdf",
           "note": "RCH 307, seat A-1. Bring WatCard, pencil, eraser",
           "score": "39/41 (95%). Felt like it went really well",
@@ -3124,7 +3124,7 @@
           "title": "ECE 105 MOCK: F25 midterm (Forrest), 110 min, 4 short + any 5 problems",
           "status": "done",
           "doc": "F25-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "note": "Finish the 5 problems after the Bakfiets meeting (60 min left), then mark against F25-M-S",
           "score": "Paused after short answers (~50 min used). Short answers ~31/40 (78%), marked by Claude, 2 marks per part assumed",
           "missed": [
@@ -3160,7 +3160,7 @@
           "unit": "e105-mock",
           "title": "ECE 105 MOCK, part 2: any 5 of the 7 problems (60 min left, about 12 min each), then mark against F25-M-S later",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "doc": "F25-M.pdf",
           "note": "Not done Wed; finish the 5 problems later"
         },
@@ -3208,7 +3208,7 @@
           "title": "Math 117: conic sections TEST, exam style, timed (29 marks, 60 min), then mark with the solutions at the back",
           "status": "done",
           "doc": "Mock 2026-10-22 - Conic sections test.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Mock-1022.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\mk1022.pdf",
           "score": "About 19/25 on the parts marked (76%), in 54 min. Q4 done but not in the photos, so unmarked",
           "missed": [
             "Q1(c) intercepts and labelled sketch missing (x = 2 +- 2sqrt10/3, only y-intercept is the vertex (0,-1))",
@@ -3224,7 +3224,7 @@
           "title": "Lunch",
           "status": "planned",
           "doc": "Math 117 - Exam pack (conic sections).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-Pack-1014b.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\pk1014b.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20117%20-%20Exam%20pack%20%28conic%20sections%29.pdf",
           "note": "Moved from Wednesday"
         },
@@ -3236,7 +3236,7 @@
           "title": "Math 115 theorems: 20-min recall, the 'watch out' converses",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Moved to Sat 24 (Math 117 exam day)"
         },
@@ -3315,7 +3315,7 @@
           "status": "moved",
           "title": "ECE 150: bitwise and integer types pack, TIMED at 2 min per mark (speed drill), then mark",
           "doc": "ECE 150 - Exam pack (Bitwise and integer types).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1009.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1009.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1009/ECE%20150%20-%20Exam%20pack%20%28Bitwise%20and%20integer%20types%29.pdf",
           "note": "Replaced by the F24 mock"
         },
@@ -3336,7 +3336,7 @@
           "title": "ECE 150 (if energy): variables, expressions, conditionals pack, timed, then sleep",
           "status": "moved",
           "doc": "ECE 150 - Exam pack (variables, expressions, conditionals).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Pack-1016.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\pk1016.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1016/ECE%20150%20-%20Exam%20pack%20%28variables%2C%20expressions%2C%20conditionals%29.pdf",
           "note": "Replaced by the F24 mock"
         },
@@ -3348,7 +3348,7 @@
           "title": "ECE 150 MOCK 2: F24 midterm, 47 marks, 90 min, timed, closed book (unseen paper)",
           "status": "done",
           "doc": "F24-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F24-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f24-m.pdf",
           "score": "Finished Fri morning. About 30/47 (65%), marked by Claude. Up from 49% on F25"
         },
         {
@@ -3373,7 +3373,7 @@
           "title": "ECE 150: finish the F24 mock from Q8, timed (about 2 min per mark), then send photos of the whole paper",
           "status": "done",
           "doc": "F24-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F24-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f24-m.pdf",
           "missed": [
             "Q3 prime factorization 1/7: only the 0/1 case",
             "Q6 call stack 2/5: g(16) gives m = -6, sum = 34, f has n = 16",
@@ -3462,7 +3462,7 @@
           "title": "ECE 105 program B1: 1D kinematics",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Fri evening went to Math 115 Sample 1"
         },
@@ -3474,7 +3474,7 @@
           "title": "Math 115 DIAGNOSTIC: Sample Midterm 1, whole paper, timed (90 min), closed book with the midterm formula sheet",
           "status": "done",
           "doc": "Math 115 - Exam pack (Sample Midterm 1).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20115%20-%20Exam%20pack%20%28Sample%20Midterm%201%29.pdf",
           "note": "Moved from 2026-10-24",
           "score": "About two thirds right in ~80 min (marked by Claude). MC 3/6. Q7, Q10, Q12(b) full",
@@ -3498,7 +3498,7 @@
           "title": "ECE 105 program B2: projectiles",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Fri evening went to Math 115 Sample 1"
         },
@@ -3519,7 +3519,7 @@
           "title": "ECE 105 program B3: projectile on an incline, river crossing",
           "status": "planned",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Problems are printed in the Keshavarzi PDFs (ECE 105\\2 Practice\\Keshavarzi problem sets). Solutions at the back of the program"
         },
@@ -3531,7 +3531,7 @@
           "title": "Math 115 proofs: P1-P26 (Weeks 1-3), read the key idea, cover, reproduce",
           "status": "moved",
           "doc": "Math 115 - Proofs to know (Weeks 1-4).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Proofs-W01-04.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\pf-w01-04.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1019/Math%20115%20-%20Proofs%20to%20know%20%28Weeks%201-4%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3543,7 +3543,7 @@
           "title": "Math 115 MOCK: Sample Midterm 2, timed (90 min), formula sheet only, then send photos",
           "status": "done",
           "doc": "F26-Sample-M2 (mock).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\MATH115-F26-Sample-M2 (mock).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\f26-sa-m2.pdf",
           "score": "About 30/43 (71%), marked by Claude. ~2 h with pauses (90 allowed). Hints on Q8, Q12(b)",
           "missed": [
             "MC 2/6: Q1 plug in (d), Q2 column span (c), Q3 square + inconsistent -> Ax=0 infinite (c), Q6 counterexample [[0,1],[0,0]] (a)",
@@ -3561,7 +3561,7 @@
           "title": "Math 115 theorems: 20-min recall, chapter 3 inverse rules",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3588,7 +3588,7 @@
           "title": "Math 115 theorems: 20-min recall",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3600,7 +3600,7 @@
           "title": "Math 115 theorems: 20-min recall, the 'watch out' converses",
           "status": "moved",
           "doc": "Math 115 - Midterm theorems (chapters 1 to 3.5).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Thm-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\tm-m.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1013/Math%20115%20-%20Midterm%20theorems%20%28chapters%201%20to%203.5%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3612,7 +3612,7 @@
           "title": "Math 115 DIAGNOSTIC: Sample Midterm 1, Block 1 (multiple choice + Q7)",
           "status": "moved",
           "doc": "Math 115 - Exam pack (Sample Midterm 1).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20115%20-%20Exam%20pack%20%28Sample%20Midterm%201%29.pdf",
           "note": "Done early, Fri 23 at 5:45 pm"
         },
@@ -3624,7 +3624,7 @@
           "title": "Math 115 DIAGNOSTIC: Sample Midterm 1, Blocks 2-3, then mark (read every MC reason)",
           "status": "moved",
           "doc": "Math 115 - Exam pack (Sample Midterm 1).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1015.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1015.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1015/Math%20115%20-%20Exam%20pack%20%28Sample%20Midterm%201%29.pdf",
           "note": "Done early, Fri 23 at 5:45 pm"
         },
@@ -3644,7 +3644,7 @@
           "title": "Math 115: matrix multiplication and inverses, Block 2",
           "status": "moved",
           "doc": "Math 115 - Exam pack (matrix multiplication, inverses).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1014.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1014.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20115%20-%20Exam%20pack%20%28matrix%20multiplication%2C%20inverses%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3664,7 +3664,7 @@
           "title": "Math 115: inverses, Block 3 (proofs), then mark",
           "status": "moved",
           "doc": "Math 115 - Exam pack (matrix multiplication, inverses).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Pack-1014.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\pk1014.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1014/Math%20115%20-%20Exam%20pack%20%28matrix%20multiplication%2C%20inverses%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3676,7 +3676,7 @@
           "title": "Math 115 MOCK: Sample Midterm 2, 90 min, timed, formula sheet only",
           "status": "moved",
           "doc": "F26 Sample Midterm 2 (MOCK).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\MATH115-F26-Sample-M2 (mock).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\f26-sa-m2.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
         {
@@ -3687,7 +3687,7 @@
           "title": "Mark the Math 115 mock, log every miss",
           "status": "moved",
           "doc": "F26 Sample Midterm 2 (MOCK).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\MATH115-F26-Sample-M2 (mock).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\f26-sa-m2.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
         {
@@ -3698,7 +3698,7 @@
           "title": "ECE 105 program B4: relative motion, slopes, circular kinematics",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3718,7 +3718,7 @@
           "title": "ECE 105 program B5: Newton's laws and friction",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3739,7 +3739,7 @@
           "title": "ECE 105 program B6: pulleys (incl. floating pulley)",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3751,7 +3751,7 @@
           "title": "ECE 105 program B7: stacked blocks, double Atwood",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3762,7 +3762,7 @@
           "unit": "e105-mock",
           "title": "ECE 105 MOCK, part 2: first 2 problems, then relearning short answer 2",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "doc": "F25-M.pdf",
           "score": "2 problems done, then reworked short answer 2 (marked with the rest Sun)"
         },
@@ -3798,7 +3798,7 @@
           "title": "Math 115 PAPER: F24 midterm, timed (90 min), then send photos",
           "status": "moved",
           "doc": "F24-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\MATH115-F24-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\f24-m.pdf",
           "note": "Replaced by the papers-first plan (Sun 4 pm)"
         },
         {
@@ -3809,7 +3809,7 @@
           "title": "ECE 105 program B8: circular dynamics",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3821,7 +3821,7 @@
           "title": "ECE 105 program B9: work and springs",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3842,7 +3842,7 @@
           "title": "ECE 105 program B10: potentials and energy diagrams",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3870,7 +3870,7 @@
           "title": "Math 115 PAPER: F22 midterm, timed (90 min), then send photos (drop if Sunday is too heavy)",
           "status": "moved",
           "doc": "F22-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\MATH115-F22-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\6 Exams\\f22-m.pdf",
           "note": "Replaced by the papers-first plan (Sun 4 pm)"
         },
         {
@@ -3881,7 +3881,7 @@
           "title": "ECE 105 MINI-MOCK 1 (F25 format): 4 short answers + any 3 of 5, timed, then mark",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -3902,7 +3902,7 @@
           "title": "ECE 105 MOCK: F25 midterm (Forrest), 110 min, 4 short + any 5 problems",
           "status": "moved",
           "doc": "F25-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "note": "Done early, Wed 21 at 4:35 pm"
         },
         {
@@ -3913,7 +3913,7 @@
           "title": "ECE 105 PAPER: Keshavarzi practice final, midterm-topic questions, timed, then mark with the key",
           "status": "moved",
           "doc": "F25-Practice-F (Keshavarzi).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-Practice-F (Keshavarzi).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-pr-f.pdf",
           "note": "Replaced by the papers-first plan (Sun 4 pm)"
         },
         {
@@ -3950,7 +3950,7 @@
           "title": "ECE 105: mark the F25 mock against F25-M-S (if not marked yet), then redo every miss from blank",
           "status": "moved",
           "doc": "F25-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
         {
@@ -3994,7 +3994,7 @@
           "title": "ECE 105 program B11: multi-concept problems",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -4023,7 +4023,7 @@
           "unit": "e105-mock",
           "status": "done",
           "title": "ECE 105 MOCK part 3: the last 3 problems you pick from F25 (about 12 min each), then send photos of all 5",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "doc": "F25-M.pdf",
           "score": "F25 problems about 42/50, whole paper about 73/90 (81%), marked by Claude. P3, P4 perfect",
           "missed": [
@@ -4042,7 +4042,7 @@
           "title": "Math 115 proofs: P27-P44 (Week 4: matrices, inverses), then the self-test page",
           "status": "moved",
           "doc": "Math 115 - Proofs to know (Weeks 1-4).pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\MATH115-Proofs-W01-04.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\pf-w01-04.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1019/Math%20115%20-%20Proofs%20to%20know%20%28Weeks%201-4%29.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -4053,7 +4053,7 @@
           "unit": "e105-mock",
           "status": "done",
           "title": "ECE 105 MOCK part 3, continued",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "doc": "F25-M.pdf"
         },
         {
@@ -4112,7 +4112,7 @@
           "title": "ECE 105 program B12: momentum, the moving wedge",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -4124,7 +4124,7 @@
           "title": "ECE 105 MINI-MOCK 2 (F25 format), timed, then mark",
           "status": "moved",
           "doc": "ECE 105 - Midterm practice program.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Set-1018.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\st1018.pdf",
           "url": "https://uofwaterloo-my.sharepoint.com/personal/j227gu_uwaterloo_ca/Documents/dOneSen/1018/ECE%20105%20-%20Midterm%20practice%20program.pdf",
           "note": "Replaced by the papers-first plan (Oct 23)"
         },
@@ -4178,7 +4178,7 @@
           "title": "ECE 105: finish the F25 mock problems (60 min left), then mark with F25-M-S",
           "status": "moved",
           "doc": "F25-M.pdf",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\ECE105-F25-M.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\6 Exams\\f25-m.pdf",
           "note": "Done Sun night (two blocks)"
         },
         {
@@ -4567,7 +4567,7 @@
           "course": "e190",
           "title": "ECE 190 Week 8: fill the lecture summary sheet from the slides (design-team traps: ignorance, staleness, social loafing)",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\ECE190-W08-Slides.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\1 Lectures\\PDF\\w08-sl.pdf",
           "note": "Moved to Sun Nov 1 or later"
         },
         {
@@ -4684,7 +4684,7 @@
           "unit": "e150-fx-new",
           "title": "ECE 150 Project 3 (Arrays): geometric and cross_correlation, with your own tests (due Tue Nov 10, 10 pm)",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P3-Spec.pdf"
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p3-sp.pdf"
         },
         {
           "start": "19:15",
@@ -4724,7 +4724,7 @@
           "unit": "e150-fx-new",
           "title": "ECE 150 Project 3: finished and submitted",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\ECE150-P3-Spec.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\5 Projects\\p3-sp.pdf",
           "note": "End time from the last save of project_3.cpp (20:51). Justin said finished around 8."
         }
       ]
@@ -4862,7 +4862,7 @@
           "title": "ENGL Worksheet V: Report Rationale II (with Eric)",
           "status": "done",
           "note": "Times from chat history and file save (01:08)",
-          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\PDF\\ENGL192-WS5-Mine.pdf"
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\PDF\\ws5-me.pdf"
         },
         {
           "start": "12:56",
@@ -5121,7 +5121,7 @@
           "unit": "e150-fx-mt",
           "title": "ECE 150 practice exam (real midterm layout), continue: Q5-7 (14 marks, about 27 min), closed book",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Mock-1111-Q.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\mk1111-q.pdf",
           "note": "Not started before ENGL at 1:00. Moved to 5:30 pm, after the ECE 150 tutorial"
         },
         {
@@ -5131,7 +5131,7 @@
           "unit": "e150-fx-mt",
           "title": "ECE 150 MOCK: rest of the F25 midterm: Q1, 2, 3, 6, 7, 8, 11, 12, 13, 14 (31 marks, 59 min), closed book, on paper",
           "status": "now",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F25-M (mock version).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f25-m.pdf",
           "note": "Started 1:45 pm. Q4, Q5, Q9 and Q10 were done Wed night in the practice exam (about 9-12 / 17), so they are skipped. Key: F25-M-S (answer key, rebuilt and tested, open after mock). Send photos after. Order (Justin, Nov 12): F25 and F26 midterms, then F24, F23, F22 finals"
         },
         {
@@ -5203,7 +5203,7 @@
           "unit": "e150-fx-mt",
           "title": "ECE 150 MOCK: whole F26 midterm again, 47 marks plus 10 bonus (Q11, Q12), 90 min, closed book, on paper",
           "status": "planned",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F26-M (blank, for redo).pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f26-m.pdf",
           "note": "Order (Justin, Nov 12): whole F25 and F26 midterms, then F24, F23, F22 finals. Free after the 3:30 one-off Math 115 lecture. Compare with your marked copy (23/47) after. Send photos"
         },
         {
@@ -5223,7 +5223,7 @@
           "unit": "e105-fx-mt",
           "title": "Catch-up: ECE 105 Mock A problems 1-5 (50 marks, about 60 min), closed book, then send photos",
           "status": "planned",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\ECE105-Mock-1026a-Q.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 105\\2 Practice\\PDF\\mk1026a-q.pdf",
           "note": "Daily 8 pm catch-up block (Justin, Nov 12): work down the unfinished list until it is empty. Starts 8:30 because the Math 115 W24 mock runs to 8:30. Short answers were done Oct 27; do only the 5 problems"
         }
       ]
@@ -5259,7 +5259,7 @@
           "unit": "e150-fx-past",
           "title": "Catch-up: ECE 150 F23 final, the new-content questions only: Q5, Q7, Q9, Q11, Q12, Q13 (24 marks, 50 min), closed book, on paper",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F23-F.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f23-f.pdf",
           "note": "Real exam questions first (Justin, Nov 12). Q1-4, 6 and 8 were done in the Oct 17 pack. Skip Q10 and Q14 (classes, linked lists). The paper has marking notes printed under some questions: cover them with a sheet. Code questions on paper here, since this is a mock | Not sat on Sat Nov 14 (the day went to building Crammy). Not re-planned yet"
         },
         {
@@ -5269,7 +5269,7 @@
           "unit": "m115-fx-new",
           "status": "done",
           "title": "Math 115 Nov 13 mock (kernel and range, rank-nullity), worked with help in chat",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\MATH115-Mock-1113-Q.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\mk1113-q.pdf",
           "note": "Times from the chat session. Asked about linear maps, subspaces, dimension, rank-nullity and nullity; reached Q1 (answered C). The answer file was left empty"
         }
       ]
@@ -5284,7 +5284,7 @@
           "course": "en192",
           "title": "ENGL Assignment 2: drafted Recommended Actions and the two smaller projects from sources (UK DfT noise camera reports, NoivelCam, GPS timing, GCC-PHAT). Design changed to four monitors",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\ENGL192-A2-QuoteBank.md",
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\a2-qb.md",
           "note": "Times from the chat session: about 15 min at 12:15, then 2:00 to 4:18 (12:30 to 2:00 went to the taskbar mod). Sources are in ENGL 192\\7 Readings. Notes for redoing the other sections are in the quote bank file"
         },
         {
@@ -5325,8 +5325,8 @@
           "unit": "m117-fx-new",
           "title": "Math 117 Problem Set 8 as a test paper (Riemann sums, definite integrals, FTC), 39 suggested marks, 75 min, on paper, for Monday's 8:30 tutorial",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\MATH117-PS8-Q.pdf",
-          "note": "Answers (the sheet's printed ones) are in MATH117-PS8-S.pdf, open after. Send photos to mark | Stopped about 9:30 pm for one ECE 150 question; finishing later"
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps8-q.pdf",
+          "note": "Answers (the sheet's printed ones) are in ps8-s.pdf, open after. Send photos to mark | Stopped about 9:30 pm for one ECE 150 question; finishing later"
         },
         {
           "start": "21:50",
@@ -5335,8 +5335,8 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 F23 final Q9 (6 marks): selection sort that removes duplicates (sort_unique), typed in a plain editor",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-F23-F-Q9.pdf",
-          "note": "Real exam question on new content (3.04-3.08). About 12 min at exam pace. Answer file: 2 Practice\\ECE150-F23-F-Q9 - my answers (2026-11-15).txt. Tests: 2 Practice\\Source\\F23-F-Q9-tests. Justin will finish it later | Nov 15: plain selection sort written, duplicates part not started. Bugs: std:size_t (one colon), compares with arr[cap] instead of arr[max_i], no return. Finish it next time"
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\f23-f-q9.pdf",
+          "note": "Real exam question on new content (3.04-3.08). About 12 min at exam pace. Answer file: 2 Practice\\f23-f-q9-me.txt. Tests: 2 Practice\\Source\\F23-F-Q9-tests. Justin will finish it later | Nov 15: plain selection sort written, duplicates part not started. Bugs: std:size_t (one colon), compares with arr[cap] instead of arr[max_i], no return. Finish it next time"
         }
       ]
     },
@@ -5350,7 +5350,7 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 F23 final Q9 (sort_unique) finished, then rewritten twice from memory",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-F23-F-Q9.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\f23-f-q9.pdf",
           "note": "Start time estimated from his first message at 11:08. Draft 2 found the max but checked duplicates after the swap; draft 3 had max_i{} instead of max_i{n} (fails 3 of 7 tests). Last from-memory version passes all 7 once one missing ')' in the if is added (third time that slip). About 5.5-6/6. Loop-start and bracket-count patterns"
         },
         {
@@ -5360,8 +5360,8 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 practice set through the day: sorting, searching and recursion (F24 final Q7, Q10, Q9; F23 final Q11-13; New insertion sort), 29 marks",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Algo-1116-Q.pdf",
-          "note": "Between classes, before the 8 pm F22 mock. Code questions typed in the notes file (2 Practice\\ECE150-Algo-1116-Q - my answers (2026-11-16).txt), call stacks on paper. Key: ECE150-Algo-1116-S.pdf, open after a question. Send answers to mark | Not started during the day. Started 10:05 pm instead"
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\al1116-q.pdf",
+          "note": "Between classes, before the 8 pm F22 mock. Code questions typed in the notes file (2 Practice\\al1116-q-me.txt), call stacks on paper. Key: al1116-s.pdf, open after a question. Send answers to mark | Not started during the day. Started 10:05 pm instead"
         },
         {
           "start": "16:37",
@@ -5378,7 +5378,7 @@
           "unit": "e150-fx-mock",
           "title": "ECE 150 MOCK: F22 final, taught questions only, closed book, on paper",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\ECE150-F22-F.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\6 Exams\\f22-f.pdf",
           "note": "Recursion (Q6) counts as taught now. Skip classes and linked lists (Q7, Q8, Q10). Moved from Sun Nov 15. Real exam questions first (Justin), so the F22 mock comes before the two new-content papers. Send photos to mark | Not sat: Justin chose Math 115 Tutorial 6 prep (4.4-4.7) for the Tue 10:30 tutorial. Not re-planned yet (Justin chose algorithm practice at 10 pm)"
         },
         {
@@ -5398,8 +5398,8 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 practice set: sorting, searching and recursion (F24 final Q7, Q10, Q9; F23 final Q11-13; New insertion sort), 29 marks",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Algo-1116-Q.pdf",
-          "note": "Moved from the daytime block. Code typed in 2 Practice\\ECE150-Algo-1116-Q - my answers (2026-11-16).txt, call stacks on paper. Key: ECE150-Algo-1116-S.pdf. Send answers to mark | Did Q1 (selection sort from the front + find_min) and Q2 (is_in with a helper), both full marks after one rewrite. First drafts: k started at 1, swapped on every smaller entry, return inside the loop, open intervals, returned the array index. Q3-Q7 left"
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\al1116-q.pdf",
+          "note": "Moved from the daytime block. Code typed in 2 Practice\\al1116-q-me.txt, call stacks on paper. Key: al1116-s.pdf. Send answers to mark | Did Q1 (selection sort from the front + find_min) and Q2 (is_in with a helper), both full marks after one rewrite. First drafts: k started at 1, swapped on every smaller entry, return inside the loop, open intervals, returned the array index. Q3-Q7 left"
         }
       ]
     },
@@ -5412,7 +5412,7 @@
           "course": "en192",
           "title": "ENGL Assignment 2: technical report work",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\ENGL192-A2-QuoteBank.md",
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\a2-qb.md",
           "note": "Opened the spec, the shared Google Doc and the quote bank on the ENGL desktop. End time is a guess"
         },
         {
@@ -5422,7 +5422,7 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 practice set (sorting, searching, recursion), continued from Q3",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Algo-1116-Q.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\al1116-q.pdf",
           "note": "Q1 (F24 Q7 selection sort) 6/6 and Q2 (F24 Q10 is_in) 4/4: both pass every test. Q3 (F23 Q11): FR right, F(3) slip (wrote 3, is 9), FC not started. Q4-Q7 left"
         },
         {
@@ -5431,7 +5431,7 @@
           "course": "en192",
           "title": "ENGL Assignment 2: technical report (15 min)",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\ENGL192-A2-QuoteBank.md",
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\a2-qb.md",
           "note": "Back to ECE 150 Q3 after"
         },
         {
@@ -5440,7 +5440,7 @@
           "course": "en192",
           "title": "ENGL Assignment 2: write one of the two smaller projects from the Draft 2b bullets",
           "status": "moved",
-          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\ENGL192-A2-QuoteBank.md",
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\a2-qb.md",
           "note": "Bullets and quotes are in the quote bank, Draft 2b and its source table | Not done: Deliverable 3 first. Not re-planned yet"
         },
         {
@@ -5449,8 +5449,8 @@
           "course": "e190",
           "title": "ECE 190 Group Deliverable 3 (due 11:59 pm)",
           "status": "done",
-          "note": "Group 14, the Groups 1-20 dropbox. Risk activity: instructions open on the 190 desktop, template ECE190-D3-Tmpl.docx | Worked with Justin on the risk tables and justifications",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\5 Projects\\ECE190-D3-Spec.pdf"
+          "note": "Group 14, the Groups 1-20 dropbox. Risk activity: instructions open on the 190 desktop, template d3-tp.docx | Worked with Justin on the risk tables and justifications",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 190\\5 Projects\\d3-sp.pdf"
         },
         {
           "start": "19:15",
@@ -5467,7 +5467,7 @@
           "unit": "e150-fx-past",
           "title": "ECE 150 practice set: finish Q3 (F23 Q11 values and FC), then Q4 (sigma and p)",
           "status": "done",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\ECE150-Algo-1116-Q.pdf",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\al1116-q.pdf",
           "note": "50 min (Justin) | Q3 (F23 Q11): FR right, FC fixed after two tries, about 1.5-2/3. Q4 (F23 Q12): sigma and p pass every check after fixes (k*k shortcut, sum = vs +=, base case), about 2.5-3/3 final. Q5 (F24 Q9 call stack): left A(1,1,1) off the stack, about 2/3"
         }
       ]
@@ -5853,6 +5853,76 @@
           "status": "done",
           "note": "Timed from chat message times; a gap over 30 minutes counts as a break.",
           "kind": "assignment"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "blocks": [
+        {
+          "start": "12:36",
+          "end": "17:04",
+          "course": "en192",
+          "title": "ENGL Assignment 2: technical report finished (edits with Eric's sections, figures, metrics, LaTeX build for Overleaf)",
+          "status": "done",
+          "kind": "assignment",
+          "path": "C:\\Users\\Justin\\Downloads\\ENGL 192\\3 Assignments\\PDF\\ENGL192-A2-Report-v2.pdf",
+          "note": "Timed from chat message times in two sessions, 12:36 to 17:04 with no gap over 30 minutes. Due Sun Nov 29."
+        },
+        {
+          "start": "17:15",
+          "end": "17:30",
+          "course": "e198",
+          "title": "Bakfiets: printability check of the new steering models in SolidWorks",
+          "status": "done",
+          "note": "Times from chat messages. Another 5 min at 19:58 asking for bigger holes."
+        },
+        {
+          "start": "17:30",
+          "end": "19:10",
+          "course": "e150",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 final diagnostic (F24 final + F22 classes): Q8 max_concat rewrite, Q15 Matrix class, Q16 interpolate first attempt",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\dg1125-q.pdf",
+          "note": "From chat times 17:30 to 18:39; no messages 18:40 to 19:10, but his Q16 attempt arrived at 19:22, so that time is counted as work. Q15 needed the approach explained (constructors, destructors, this, i*n_+j).",
+          "score": "First attempts: Q8 1/5, Q15 0/8, Q16 2/8; all rewritten to correct",
+          "missed": [
+            "Q8 (limit with unsigned n, while(true))",
+            "Q15 (classes with new/delete, i*n_+j, *this)",
+            "Q16 (new array, delete[], cap_)"
+          ]
+        },
+        {
+          "start": "19:11",
+          "end": "19:21",
+          "course": "en192",
+          "title": "ENGL Assignment 2: last wording fixes and the muffler source",
+          "status": "done",
+          "note": "Times from chat messages."
+        },
+        {
+          "start": "19:22",
+          "end": "19:55",
+          "course": "e150",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 diagnostic: Q16 fixed, Q6 max_sum first attempt and fix. Diagnostic finished",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\dg1125-q.pdf",
+          "score": "Whole diagnostic, first attempts: 12/45 (Q6 2/5 after review); every question corrected",
+          "missed": [
+            "Q6 (cap-1 ranges, inner bound, sum reset, best start)"
+          ],
+          "note": "Results in dOneSen 1125. Mock final 1 (F23 final, 52 marks, 110 min) built for next time: ECE 150\\2 Practice\\PDF\\mk1128-q.pdf."
+        },
+        {
+          "start": "20:23",
+          "end": "21:55",
+          "course": "m115",
+          "title": "Math 115: diagnostic corrections Q14 to Q22, then chapter 4 from the start (span, independence, basis, dimension, subspaces, Col and Null)",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\dg1124-fx2.pdf",
+          "note": "Times from chat messages. Worked through span, basis from an equation (right: basis of x1+x2+x3=0) and the matrix as a function. Mock final 1 (76 marks, 140 min, 80% post-midterm) built: Math 115\\2 Practice\\PDF\\mk1128-q.pdf, not sat yet."
         }
       ]
     },
