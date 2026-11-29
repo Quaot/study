@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:30:00-05:00",
+  "updated": "2026-11-28T23:50:00-05:00",
   "term": "Fall 2026 · 1A Electrical Engineering",
   "rhythm": [
     {
@@ -5853,6 +5853,196 @@
           "status": "done",
           "note": "Timed from chat message times; a gap over 30 minutes counts as a break.",
           "kind": "assignment"
+        },
+        {
+          "start": "21:31",
+          "end": "22:13",
+          "course": "m115",
+          "unit": "m115-fx-past",
+          "title": "Math 115 final diagnostic (W24 final), Q1 to Q14(a)",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\dg1124-q.pdf",
+          "score": "15/26 on Q1 to Q14(a)",
+          "missed": [
+            "Q5 det properties",
+            "Q6 proj in Span",
+            "Q7 dimension counting",
+            "Q11 projection composed",
+            "Q13(c) row slip",
+            "Q14 setup"
+          ],
+          "note": "Started 21:31, stopped at Q14(b) at 22:13. Times from chat messages; a gap over 30 minutes counts as a break."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "blocks": [
+        {
+          "start": "15:41",
+          "end": "16:20",
+          "course": "m115",
+          "title": "Math 115 diagnostic corrections, Q1 to Q14(a): proj and Span, linear maps, Q11 choices",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\dg1124-fx.pdf",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "16:58",
+          "end": "17:51",
+          "course": "e198",
+          "title": "Bakfiets: steering designs to GitHub, new gears and pedal issue, mech tasks for the team",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "18:43",
+          "end": "19:05",
+          "course": "e198",
+          "title": "Bakfiets: VESC Tool for the motor controller",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "21:56",
+          "end": "22:32",
+          "course": "m115",
+          "unit": "m115-fx-past",
+          "title": "Math 115 diagnostic: Q14 redone, Q15 to Q22",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\dg1124-q.pdf",
+          "score": "39/67 for the whole paper (58%)",
+          "missed": [
+            "Q15(b) row sign",
+            "Q16 Col and Null",
+            "Q17 z/w and |w|",
+            "Q18(b) basis of a plane",
+            "Q19 row slip",
+            "Q22 A^2 = 0 proof"
+          ],
+          "note": "Chapter 4 lost 13 of the 28 marks. Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "22:44",
+          "end": "23:38",
+          "course": "e150",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 final diagnostic (F24 final + F22 classes), Q1 to Q5",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\dg1125-q.pdf",
+          "score": "7/19 on Q1 to Q5",
+          "missed": [
+            "Q1 bit compare",
+            "Q2 first condition",
+            "Q3 counted bits",
+            "Q4 flag and second loop",
+            "Q5 leak and dangling"
+          ],
+          "note": "Start time from his answers file (10:44 PM). Stopped at Q6."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "blocks": [
+        {
+          "start": "13:20",
+          "end": "14:02",
+          "course": "e198",
+          "title": "Bakfiets: pictures and pages for the Bakfiets website",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "13:22",
+          "end": "15:27",
+          "course": "en192",
+          "title": "ENGL Assignment 3 poster: layout, colours and diagrams in Canva",
+          "status": "done",
+          "kind": "assignment",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "16:11",
+          "end": "16:27",
+          "course": "en192",
+          "title": "ENGL poster: colour and chart fixes, built in Canva",
+          "status": "done",
+          "kind": "assignment",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "16:30",
+          "end": "17:20",
+          "course": "e150",
+          "title": "ECE 150 Tutorial 10: objects and operator overloading (Numeric_array)",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\t10.pdf",
+          "note": "Tutorial slot. Chat messages about his Numeric_array code at 16:34 to 16:57."
+        },
+        {
+          "start": "21:39",
+          "end": "21:55",
+          "course": "e105",
+          "title": "ECE 105 past tutorial quizzes (Weeks 5, 6, 9 and Quiz 8) typed up with solutions; Mastering Physics questions",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "blocks": [
+        {
+          "start": "12:14",
+          "end": "12:45",
+          "course": "e105",
+          "title": "ECE 105 tutorial redo with help: pendulum, torque, part (a) to (d)",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "13:09",
+          "end": "13:50",
+          "course": "e198",
+          "title": "Bakfiets: steering feedback, chamfers and a measurement list for the frame",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "13:25",
+          "end": "14:05",
+          "course": "e105",
+          "title": "ECE 105 tutorial redo, parts (e) and the last question",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "15:56",
+          "end": "16:55",
+          "course": "e150",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 diagnostic corrections Q1 to Q5, worked from prompts",
+          "status": "done",
+          "note": "All of Q1 to Q4 rewritten to correct; Q5 partly. Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "20:19",
+          "end": "21:35",
+          "course": "e150",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 diagnostic: Q8 max_concat first attempt and rewrite, Q15 started",
+          "status": "done",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\dg1125-q.pdf",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
+        },
+        {
+          "start": "21:43",
+          "end": "22:45",
+          "course": "e198",
+          "title": "Bakfiets: steering: collar measurements and the bottom disk mount",
+          "status": "done",
+          "note": "Times from chat messages; a gap over 30 minutes counts as a break."
         }
       ]
     },
