@@ -6138,6 +6138,26 @@
           "kind": "cumulative",
           "path": "C:\\Users\\Justin\\Downloads\\Math 117\\1 Lectures\\PDF\\nt-v4.pdf",
           "note": "Read first, then the clean sets on paper. Answers on ps5-s and ps6-s."
+        },
+        {
+          "start": "21:00",
+          "end": "21:50",
+          "course": "e150",
+          "kind": "same-day",
+          "status": "planned",
+          "title": "ECE 150: linked lists with dynamic allocation (deck 5.03, today's lecture), then from blank write Node and Linked_list with push_front, front, pop_front and the destructor, compile and test",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\1 Lectures\\PDFs\\5.03 Linked lists with dynamic allocation.pdf",
+          "note": "Primer for 5.01 and 5.02: ECE 150\\Notebook\\PDF\\pm-5.01-5.02.pdf. Targets the diagnostic weak spot (classes with new and delete). Check: no leaks, empty list, one node."
+        },
+        {
+          "start": "22:00",
+          "end": "22:50",
+          "course": "m115",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "Math 115: chapter 5 linear transformations (notes 5.1 to 5.5, pages 215 to 260), then mock 1 Q11 from blank (F15 midterm Q7: domain, codomain, standard matrix, [M o L])",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\nt.pdf",
+          "note": "Mock 1 Q11 was left blank on 29 Nov. Key: Math 115\\2 Practice\\PDF\\mk1128-s.pdf. Final is Dec 10, the first exam."
         }
       ]
     },
