@@ -6131,16 +6131,16 @@
         },
         {
           "start": "20:00",
-          "end": "20:50",
+          "end": "22:57",
           "course": "m117",
           "title": "Math 117 relearn block 1: 9.2 derivatives of inverses and 9.5 MVT (notes pages 60 to 61 and 63 to 65), then ps5-q differentiation part and ps6-q MVT questions",
-          "status": "planned",
+          "status": "done",
           "kind": "cumulative",
           "path": "C:\\Users\\Justin\\Downloads\\Math 117\\1 Lectures\\PDF\\nt-v4.pdf",
-          "note": "Read first, then the clean sets on paper. Answers on ps5-s and ps6-s."
+          "note": "Read 9.2 and 9.5 in the notes. Practice not done yet: the questions are in 2 Practice\\Topic packs\\pk-9.2.pdf and pk-9.5.pdf (MVT exam questions F20 Q2(c), F23 Q5(a), F24 Q6(a))."
         },
         {
-          "start": "21:00",
+          "start": "22:57",
           "end": "21:50",
           "course": "e150",
           "kind": "same-day",
