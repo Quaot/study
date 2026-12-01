@@ -6145,9 +6145,9 @@
           "course": "e150",
           "kind": "same-day",
           "status": "planned",
-          "title": "ECE 150: linked lists with dynamic allocation (deck 5.03, today's lecture), then from blank write Node and Linked_list with push_front, front, pop_front and the destructor, compile and test",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\1 Lectures\\PDFs\\5.03 Linked lists with dynamic allocation.pdf",
-          "note": "Primer for 5.01 and 5.02: ECE 150\\Notebook\\PDF\\pm-5.01-5.02.pdf. Targets the diagnostic weak spot (classes with new and delete). Check: no leaks, empty list, one node."
+          "title": "ECE 150: finish today's lecture deck 5.03 (linked lists with dynamic allocation) with the 5.03 primer beside it, then the four check questions at its end",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\Notebook\\PDF\\pm-5.03.pdf",
+          "note": "Deck: ECE 150\\1 Lectures\\PDFs\\5.03 Linked lists with dynamic allocation.pdf. Primer code compiled and tested. If time is left, write pop_front and the destructor from blank."
         },
         {
           "start": "22:00",
@@ -6155,9 +6155,9 @@
           "course": "m115",
           "kind": "cumulative",
           "status": "planned",
-          "title": "Math 115: chapter 5 linear transformations (notes 5.1 to 5.5, pages 215 to 260), then mock 1 Q11 from blank (F15 midterm Q7: domain, codomain, standard matrix, [M o L])",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\1 Lectures\\PDF\\nt.pdf",
-          "note": "Mock 1 Q11 was left blank on 29 Nov. Key: Math 115\\2 Practice\\PDF\\mk1128-s.pdf. Final is Dec 10, the first exam."
+          "title": "Math 115: mock final 1 corrections. Redo every lost question on paper from the prompts in mk1128-fx (Q2, Q4, Q5, Q6, Q8, Q10, Q11, Q14, Q15), then check against mk1128-s",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\mk1128-fx.pdf",
+          "note": "Results: dOneSen 1129, Math 115 - Mock final 1 results.md (30.5/61). Q11 is chapter 5, notes pages 215 to 260 if the prompt is not enough."
         }
       ]
     },
