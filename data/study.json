@@ -6157,22 +6157,43 @@
             "Q4 (power not multiplied after the last /10; no sign)",
             "Q6 (no ++i; never writes back into arr; delete without [])"
           ]
-        },
-        {
-          "start": "22:00",
-          "end": "22:50",
-          "course": "m115",
-          "kind": "cumulative",
-          "status": "planned",
-          "title": "Math 115: mock final 1 corrections. Redo every lost question on paper from the prompts in mk1128-fx (Q2, Q4, Q5, Q6, Q8, Q10, Q11, Q14, Q15), then check against mk1128-s",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\mk1128-fx.pdf",
-          "note": "Results: dOneSen 1129, Math 115 - Mock final 1 results.md (30.5/61). Q11 is chapter 5, notes pages 215 to 260 if the prompt is not enough."
         }
       ]
     },
     {
       "date": "2026-12-01",
       "blocks": [
+        {
+          "start": "10:00",
+          "end": "10:50",
+          "course": "e150",
+          "kind": "cumulative",
+          "status": "planned",
+          "unit": "e150-fx-past",
+          "title": "ECE 150 mock final 1: Q7 to Q13 timed (24 marks, about 50 min), typed in mk1128-q-me.txt",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\mk1128-q.pdf",
+          "note": "Q1 to Q6 done 30 Nov, 15/28. Key mk1128-s.pdf only after the 50 minutes."
+        },
+        {
+          "start": "11:00",
+          "end": "11:50",
+          "course": "e150",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "ECE 150 mock final 1 corrections: redo Q1, Q2, Q4 and Q6 from the prompts, compile and test",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\mk1128-q.pdf",
+          "note": "Prompts in dOneSen 1130, ECE 150 - Mock final 1 results (Q1 to Q6).md."
+        },
+        {
+          "start": "12:30",
+          "end": "13:20",
+          "course": "m115",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "Math 115: mock final 1 corrections. Redo every lost question on paper from the prompts in mk1128-fx (Q2, Q4, Q5, Q6, Q8, Q10, Q11, Q14, Q15), then check against mk1128-s",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\mk1128-fx.pdf",
+          "note": "Results: dOneSen 1129, Math 115 - Mock final 1 results.md (30.5/61). Q11 is chapter 5, notes pages 215 to 260 if the prompt is not enough. Moved from 30 Nov, 10 pm."
+        },
         {
           "start": "19:00",
           "end": "19:50",
