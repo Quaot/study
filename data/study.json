@@ -6120,14 +6120,109 @@
       "date": "2026-11-30",
       "blocks": [
         {
-          "start": "19:00",
-          "end": "19:50",
+          "start": "20:00",
+          "end": "20:50",
           "course": "m117",
           "title": "Math 117: improper integrals from type 2 on (Thinula's notes 16.2 Type 2 and 16.3 p-integrals, pages 140 to 142), then Problem Set 11 Q1, Q4 and Q5",
           "status": "planned",
           "kind": "same-day",
           "path": "C:\\Users\\Justin\\Downloads\\Math 117\\1 Lectures\\PDF\\nt-v4.pdf",
           "note": "Type 1 (16.1, page 137) read on Nov 30. Start at page 140. PS11 Q2 and Q3 are polar coordinates, not taught yet. Answers are printed on the sheet."
+        },
+        {
+          "start": "21:00",
+          "end": "21:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 1: 9.2 derivatives of inverses and 9.5 MVT (notes pages 60 to 61 and 63 to 65), then ps5-q differentiation part and ps6-q MVT questions",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\1 Lectures\\PDF\\nt-v4.pdf",
+          "note": "Read first, then the clean sets on paper. Answers on ps5-s and ps6-s."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "blocks": [
+        {
+          "start": "19:00",
+          "end": "19:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 2: 9.7 related rates and 9.8 tangent line approximation (pages 68 to 72), then the rest of ps6-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps6-q.pdf",
+          "note": "Answers on ps6-s."
+        },
+        {
+          "start": "20:00",
+          "end": "20:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 3: 10.3 curve sketching (pages 73 to 82, skim 10.1 and 10.2 first), then ps7-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps7-q.pdf",
+          "note": "Answers on ps7-s."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "blocks": [
+        {
+          "start": "19:00",
+          "end": "19:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 4: 11.1 Riemann sums and 11.2 definite integrals and FTC (pages 86 to 98), then ps8-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps8-q.pdf",
+          "note": "Answers in ps8-s."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "blocks": [
+        {
+          "start": "19:00",
+          "end": "19:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 5: 13.1 area between curves and 13.2 average value (pages 111 to 116), then the area and average value questions in ps9-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps9-q.pdf",
+          "note": "Answers in ps9-s. Presentation day, so this one can slide to Friday morning."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "blocks": [
+        {
+          "start": "19:00",
+          "end": "19:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 6: 14.1 trig substitution (pages 117 to 120), then ps10-q Q1 and tutorial 9 Q1(b) again from blank",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps10-q.pdf",
+          "note": "Answers on ps10. Tutorial 9 sheet: 3 Assignments\\a9.pdf. Watch the completed square: 3+4x-4x^2 = 4-(2x-1)^2."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "blocks": [
+        {
+          "start": "10:00",
+          "end": "10:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 7: 15.1 arc length and 15.2 volumes, disk, washer and shells (pages 123 to 136), then the length and volume questions in ps10-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps10-q.pdf",
+          "note": "Skip surface area, which is off the syllabus this term. Mastering Physics after this."
         }
       ]
     },
