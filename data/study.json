@@ -6140,14 +6140,23 @@
           "note": "Read 9.2 and 9.5 in the notes. Practice not done yet: the questions are in 2 Practice\\Topic packs\\pk-9.2.pdf and pk-9.5.pdf (MVT exam questions F20 Q2(c), F23 Q5(a), F24 Q6(a))."
         },
         {
-          "start": "22:57",
-          "end": "21:50",
+          "start": "23:00",
+          "end": "23:50",
           "course": "e150",
           "kind": "same-day",
-          "status": "planned",
-          "title": "ECE 150 mock final 1 (F23 final, 52 marks, 110 min), on paper, timed, as far as the block allows",
+          "status": "done",
+          "title": "ECE 150 mock final 1 (F23 final), Q1 to Q6 timed, typed in mk1128-q-me.txt",
           "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\mk1128-q.pdf",
-          "note": "Key: mk1128-s.pdf. Send photos for marking. Note where you stopped so the rest can be finished timed."
+          "note": "Results in dOneSen 1130. Q7 to Q13 (24 marks) still to do timed.",
+          "unit": "e150-fx-past",
+          "score": "15/28 on Q1 to Q6 in 50 min (Q1 1/4, Q2 3/6, Q3 3/5, Q4 2/4, Q5 3/4, Q6 3/5)",
+          "missed": [
+            "Q1 (bit returns n>>k; set uses &; reset uses | ~mask)",
+            "Q2 (no spaces printed; while never runs)",
+            "Q3 (assigns to max, best never changes; void return)",
+            "Q4 (power not multiplied after the last /10; no sign)",
+            "Q6 (no ++i; never writes back into arr; delete without [])"
+          ]
         },
         {
           "start": "22:00",
