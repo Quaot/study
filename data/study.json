@@ -6145,9 +6145,9 @@
           "course": "e150",
           "kind": "same-day",
           "status": "planned",
-          "title": "ECE 150: finish today's lecture deck 5.03 (linked lists with dynamic allocation) with the 5.03 primer beside it, then the four check questions at its end",
-          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\Notebook\\PDF\\pm-5.03.pdf",
-          "note": "Deck: ECE 150\\1 Lectures\\PDFs\\5.03 Linked lists with dynamic allocation.pdf. Primer code compiled and tested. If time is left, write pop_front and the destructor from blank."
+          "title": "ECE 150 mock final 1 (F23 final, 52 marks, 110 min), on paper, timed, as far as the block allows",
+          "path": "C:\\Users\\Justin\\Downloads\\ECE 150\\2 Practice\\PDF\\mk1128-q.pdf",
+          "note": "Key: mk1128-s.pdf. Send photos for marking. Note where you stopped so the rest can be finished timed."
         },
         {
           "start": "22:00",
