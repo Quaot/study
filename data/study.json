@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:50:00-05:00",
+  "updated": "2026-12-01T20:30:00-05:00",
   "term": "Fall 2026 · 1A Electrical Engineering",
   "rhythm": [
     {
@@ -6205,14 +6205,38 @@
           "note": "Answers on ps6-s."
         },
         {
-          "start": "20:00",
-          "end": "20:50",
-          "course": "m117",
-          "title": "Math 117 relearn block 3: 10.3 curve sketching (pages 73 to 82, skim 10.1 and 10.2 first), then ps7-q",
-          "status": "planned",
+          "start": "20:30",
+          "end": "21:20",
+          "course": "m115",
           "kind": "cumulative",
-          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps7-q.pdf",
-          "note": "Answers on ps7-s."
+          "status": "planned",
+          "title": "Math 115 post-midterm tutorials 1 of 3: Tutorial 5 (spanning sets and linear independence), Q1 to Q3 on paper",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\t5-q.pdf",
+          "covers": [
+            "4.1",
+            "4.2"
+          ],
+          "note": "Question-only copy cut from t5-s.pdf. Mark against t5-s.pdf from a photo."
+        },
+        {
+          "start": "21:30",
+          "end": "22:20",
+          "course": "m115",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "Math 115 post-midterm tutorials 2 of 3: Tutorial 6 (bases, Null and Col, extending a set to a basis), then Tutorial 7 (linear transformations)",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\t6-q.pdf",
+          "note": "t6-q.pdf and t7-q.pdf; keys t6-s.pdf and t7-s.pdf. T6 Q1 to Q4(a) were done once on 16 Nov with help."
+        },
+        {
+          "start": "22:30",
+          "end": "23:20",
+          "course": "m115",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "Math 115 post-midterm tutorials 3 of 3: Tutorial 8 (determinants and complex numbers), then Tutorial 9 (complex roots and polynomials)",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\t8-q.pdf",
+          "note": "t8-q.pdf typed from the projected sheet (photos in 2 Practice\\Source). No solutions posted for T8 or T9 yet, so answers are checked by Claude."
         }
       ]
     },
@@ -6228,6 +6252,16 @@
           "kind": "cumulative",
           "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps8-q.pdf",
           "note": "Answers in ps8-s."
+        },
+        {
+          "start": "20:00",
+          "end": "20:50",
+          "course": "m117",
+          "title": "Math 117 relearn block 3: 10.3 curve sketching (pages 73 to 82, skim 10.1 and 10.2 first), then ps7-q",
+          "status": "planned",
+          "kind": "cumulative",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\2 Practice\\PDF\\ps7-q.pdf",
+          "note": "Answers on ps7-s. Moved from 1 Dec, 8 pm, for the Math 115 tutorial blocks."
         }
       ]
     },
