@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:10:00-05:00",
+  "updated": "2026-12-01T23:30:00-05:00",
   "term": "Fall 2026 · 1A Electrical Engineering",
   "rhythm": [
     {
@@ -6243,6 +6243,16 @@
           "title": "Math 115 post-midterm tutorials 3 of 3: Tutorial 8 (determinants and complex numbers), then Tutorial 9 (complex roots and polynomials)",
           "path": "C:\\Users\\Justin\\Downloads\\Math 115\\2 Practice\\PDF\\t8-q.pdf",
           "note": "t8-q.pdf typed from the projected sheet (photos in 2 Practice\\Source). No solutions posted for T8 or T9 yet, so answers are checked by Claude."
+        },
+        {
+          "start": "23:30",
+          "end": "00:20",
+          "course": "m117",
+          "kind": "cumulative",
+          "status": "planned",
+          "title": "Math 117 tutorials, working backwards: Assignment 9 (partial fractions, trig substitution, volumes about both axes, arc length of a catenary), on paper",
+          "path": "C:\\Users\\Justin\\Downloads\\Math 117\\3 Assignments\\a9.pdf",
+          "note": "No solutions filed for A9, so Claude checks it from photos. Next: A8 (a8-ph.jpg), A7, A6, A5, then the gap topics (improper integrals, polar, derivatives of inverses, implicit and log differentiation, continuity and IVT, derivative definition)."
         }
       ]
     },
